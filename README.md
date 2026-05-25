@@ -4,7 +4,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.110-009688?logo=fastapi)
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter)
-![License](https://img.shields.io/badge/License-MIT-green)
+
 
 > ⚠️ **Disclaimer:** This project is for research and educational purposes only. Predictions generated are **not investment advice**.
 
