@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.env
+.venv
+venv/
+env/
+
+# Model weights (large files — retrain locally)
+data/models/*.pt
+data/models/*.pth
+
+# Raw & processed data (regenerate with pipeline)
+data/raw/
+data/processed/
+
+# Logs & temp files
+*.log
+*.txt
+!requirements.txt
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Flutter build artifacts
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/pubspec.lock
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
